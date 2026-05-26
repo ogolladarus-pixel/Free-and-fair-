@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Outfit", system-ui, sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Force brand colors to match the refined Slate monochrome palette of Geometrical Balance */
+  --color-emerald-50: var(--color-slate-50);
+  --color-emerald-100: var(--color-slate-100);
+  --color-emerald-200: var(--color-slate-200);
+  --color-emerald-300: var(--color-slate-300);
+  --color-emerald-400: var(--color-slate-400);
+  --color-emerald-500: var(--color-slate-500);
+  --color-emerald-600: var(--color-slate-700);
+  --color-emerald-700: var(--color-slate-900);
+  --color-emerald-800: var(--color-slate-950);
+  --color-emerald-900: var(--color-slate-950);
+  --color-emerald-950: var(--color-slate-950);
+
+  --color-teal-800: var(--color-slate-900);
+
+  /* Warm tones and auxiliary colors converted to geometric neutrals or sharp high contrast slates */
+  --color-stone-50: #fafafa;
+  --color-stone-100: #f4f4f5;
+  --color-stone-150: #e4e4e7;
+  --color-stone-200: #e4e4e7;
+  --color-stone-300: #d4d4d8;
+  --color-stone-400: #a1a1aa;
+  --color-stone-500: #71717a;
+  --color-stone-600: #52525b;
+  --color-stone-700: #3f3f46;
+  --color-stone-800: #27272a;
+  --color-stone-900: #18181b;
+  --color-stone-950: #09090b;
+
+  --color-brand-green-50: var(--color-slate-50);
+  --color-brand-green-100: var(--color-slate-100);
+  --color-brand-green-600: var(--color-slate-900);
+  --color-brand-green-700: var(--color-slate-950);
+  --color-brand-green-800: var(--color-slate-950);
+  --color-brand-gold-50: var(--color-slate-50);
+  --color-brand-gold-100: var(--color-slate-100);
+  --color-brand-gold-600: var(--color-slate-700);
+  --color-brand-gold-700: var(--color-slate-900);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc; /* Slate-50 precisely matching the Design HTML */
+  color: #0f172a; /* Slate-900 precisely matching the Design HTML */
+  margin: 0;
+}
+
+/* 
+ * GEOMETRIC BALANCE THEME DEFINITIONS
+ * Completely override rounded styles for sharp architectural balance (90 deg corners)
+ */
+.rounded-xl, .rounded-2xl, .rounded-3xl, .rounded-lg, .rounded-md, .rounded-full {
+  border-radius: 0px !important;
+}
+
+/* Permit checkboxes and small key bullet markers to remain default but others are strictly square */
+input[type="checkbox"] {
+  border-radius: 0px !important;
+}
+
+/* Extra touch of border and geometric elegance throughout headers and lists */
+header {
+  border-bottom: 1px solid var(--color-slate-200) !important;
+  background-color: #ffffff !important;
+}
+
+nav button {
+  text-transform: uppercase !important;
+  letter-spacing: 0.15em !important;
+  font-weight: 700 !important;
+}
+
+/* Custom scrollbar to slate tones */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.4);
+}
